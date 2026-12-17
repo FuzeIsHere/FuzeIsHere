@@ -5,9 +5,9 @@ Third-year B.Tech student focused on backend mechanics, algorithms, and building
 - **miniCDN** — Asynchronous edge-caching and reverse-proxy CDN built in Java using Netty and off-heap caching.
 - **Recall** — Personal knowledge base with React, FastAPI, vector search, and a custom Min-Heap deduplication pipeline.
 - **Neural Net from Scratch** — Feedforward network with Batch Normalization in pure NumPy, moving into PyTorch architectures.
-- **Algorithms** — 500+ LeetCode problems solved in C++ (~85 Hard) and competitive programming contests.
+- **Algorithms** — 500+ LeetCode problems solved in C++ (~100 Hard) and participating in contests (knight).
 
-**Stack:** C++ · Java · Python · JavaScript · React · FastAPI · Netty · PyTorch
+**Stack:** JavaScript · React · Python · FastAPI · Java · Netty · C++
 
 <br />
 
