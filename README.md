@@ -13,5 +13,5 @@ Third-year B.Tech student focused on backend mechanics, algorithms, and building
 
 <!-- STATS:START -->
 **GitHub Snapshot:** 3 public repos · 0 stars  
-**Top Languages:** JavaScript (56.2%) · CSS (26.2%) · Java (8.3%) · Python (8.2%) · Dockerfile (0.8%)
+**Top Languages:** JavaScript (57.3%) · CSS (26.0%) · Java (7.9%) · Python (7.8%) · Dockerfile (0.8%)
 <!-- STATS:END -->
